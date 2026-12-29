@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.libokang/mcp",
+  "title": "Libo MCP",
+  "description": "Cast BaZi, Zi Wei, Qi Men and Liu Yao charts, manage saved charts and ask Libo for readings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://libokang.com/mcp/",
+  "icons": [
+    {
+      "src": "https://libokang.com/favicon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://libo.libokang.com/mcp"
+    }
+  ]
+}
