@@ -23,6 +23,8 @@ For a reading, try asking how two approaches compare, then follow up on a specif
 
 In a client that supports remote MCP and OAuth, add the server URL. Sign in to Libo in the browser, review the requested permissions and return to your client. No local service or personal API key is required. This repository contains connection examples and public metadata. Libo hosts the service.
 
+[mcp.tc](https://mcp.tc/i/libo) has quick links for Cursor, VS Code and Claude. You can also find Libo on [Claude Code Agents](https://www.claudecodeagents.com/mcp/libo) and [Glama](https://glama.ai/mcp/connectors/com.libokang/mcp). To explore other tools for AI clients, browse [ToolIndex](https://toolindex.org/).
+
 **Claude Code**
 
 ```sh
