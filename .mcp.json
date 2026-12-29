@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "libo": {
+      "type": "http",
+      "url": "https://libo.libokang.com/mcp"
+    }
+  }
+}
