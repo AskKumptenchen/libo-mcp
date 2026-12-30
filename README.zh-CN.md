@@ -1,4 +1,6 @@
 # Libo 康立波国学 MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-askkumptenchen-libo-mcp-f8c4a20d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-askkumptenchen-libo-mcp-f8c4a20d)
+
 
 [English](README.md) · [接入说明](https://libokang.com/zh-hans/mcp/) · [繁體中文](https://libokang.com/zh-hant/mcp/)
 
