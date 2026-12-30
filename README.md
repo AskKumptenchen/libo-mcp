@@ -1,4 +1,6 @@
 # Libo MCP · Chinese astrology in your AI client
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-askkumptenchen-libo-mcp-f8c4a20d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-askkumptenchen-libo-mcp-f8c4a20d)
+
 
 [简体中文](README.zh-CN.md) · [Connection guide](https://libokang.com/mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.libokang%2Fmcp/versions/latest)
 
